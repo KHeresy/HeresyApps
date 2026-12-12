@@ -1,0 +1,14 @@
+{
+  "description": "Unofficial Facebook Messenger desktop application",
+  "homepage": "https://github.com/KHeresy/FacebookMessengerApp",
+  "license": "WTFPL",
+  "shortcuts": [
+    [
+      "Facebook Messenger.exe",
+      "Facebook Messenger"
+    ]
+  ],
+  "version": "1.6.0.20261212",
+  "url": "https://github.com/KHeresy/FacebookMessengerApp/releases/download/v1.6.0%2B20261212/Facebook.Messenger-1.6.0.zip",
+  "hash": "febf6b4c36d76493107a7a4b2d3260365c3fc5745f23b403e02372b53d971584"
+}
