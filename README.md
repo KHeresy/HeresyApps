@@ -25,6 +25,7 @@ The Scoop bucket contains:
 
 - **Facebook Messenger App** — unofficial desktop app ([project](https://github.com/KHeresy/FacebookMessengerApp)). Its manifest is [`bucket/facebook-messenger-app.json`](bucket/facebook-messenger-app.json).
 - **YouTube Music** — desktop app for Windows ([project](https://github.com/KHeresy/WinYouTubeMusic)). Its manifest is [`bucket/win-youtube-music.json`](bucket/win-youtube-music.json).
+- **Windows Explorer Selector** — a Windows Explorer enhancement tool ([project](https://github.com/KHeresy/WindowsExplorerSelector)). Its manifest is [`bucket/explorer-selector.json`](bucket/explorer-selector.json).
 
 Add the bucket and install either app:
 
@@ -32,9 +33,10 @@ Add the bucket and install either app:
 scoop bucket add heresyapps https://github.com/KHeresy/HeresyApps
 scoop install heresyapps/facebook-messenger-app
 scoop install heresyapps/win-youtube-music
+scoop install heresyapps/explorer-selector
 ```
 
-The Windows packages use portable ZIPs managed by Scoop; the Facebook Messenger NSIS installer is also available from GitHub Releases. Update Scoop and the apps with `scoop update` followed by `scoop update facebook-messenger-app` or `scoop update win-youtube-music`.
+The Windows packages use portable ZIPs managed by Scoop; the Facebook Messenger NSIS installer is also available from GitHub Releases. Update Scoop and the apps with `scoop update` followed by `scoop update facebook-messenger-app`, `scoop update win-youtube-music`, or `scoop update explorer-selector`.
 
 ## 中文
 
@@ -61,6 +63,7 @@ Scoop bucket 提供以下應用程式：
 
 - **Facebook Messenger App** — 非官方桌面應用程式（[專案連結](https://github.com/KHeresy/FacebookMessengerApp)）。其 manifest 維護於 [`bucket/facebook-messenger-app.json`](bucket/facebook-messenger-app.json)。
 - **YouTube Music** — Windows 桌面應用程式（[專案連結](https://github.com/KHeresy/WinYouTubeMusic)）。其 manifest 維護於 [`bucket/win-youtube-music.json`](bucket/win-youtube-music.json)。
+- **Windows Explorer Selector** — Windows 檔案總管增強工具（[專案連結](https://github.com/KHeresy/WindowsExplorerSelector)）。其 manifest 維護於 [`bucket/explorer-selector.json`](bucket/explorer-selector.json)。
 
 新增 bucket 並安裝任一應用程式：
 
@@ -68,6 +71,7 @@ Scoop bucket 提供以下應用程式：
 scoop bucket add heresyapps https://github.com/KHeresy/HeresyApps
 scoop install heresyapps/facebook-messenger-app
 scoop install heresyapps/win-youtube-music
+scoop install heresyapps/explorer-selector
 ```
 
 Windows 套件使用由 Scoop 管理的免安裝 ZIP；Facebook Messenger 的 NSIS 安裝程式也可從 GitHub Releases 取得。更新 Scoop 後，可使用 `scoop update facebook-messenger-app` 或 `scoop update win-youtube-music` 更新對應應用程式：
@@ -76,4 +80,5 @@ Windows 套件使用由 Scoop 管理的免安裝 ZIP；Facebook Messenger 的 NS
 scoop update
 scoop update facebook-messenger-app
 scoop update win-youtube-music
+scoop update explorer-selector
 ```

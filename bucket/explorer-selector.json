@@ -1,0 +1,14 @@
+{
+  "description": "A Windows Explorer enhancement tool for searching and selecting files",
+  "homepage": "https://github.com/KHeresy/WindowsExplorerSelector",
+  "license": "LGPL-3.0-only",
+  "shortcuts": [
+    [
+      "ExplorerSelector.exe",
+      "Explorer Selector"
+    ]
+  ],
+  "version": "0.2.2",
+  "url": "https://github.com/KHeresy/WindowsExplorerSelector/releases/download/v0.2.2/ExplorerSelector-Release.zip",
+  "hash": "7034e60f24e131dc3a7ba2646a2e68e3979d8265252b6ef37e46c074d959df21"
+}
