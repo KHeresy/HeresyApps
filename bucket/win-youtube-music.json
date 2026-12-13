@@ -1,10 +1,10 @@
 {
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "YouTube Music desktop application for Windows",
   "homepage": "https://github.com/KHeresy/WinYouTubeMusic",
   "license": "MIT",
-  "url": "https://github.com/KHeresy/WinYouTubeMusic/releases/download/v0.2.1/WinYouTubeMusic-win-x64.zip",
-  "hash": "11ced16736bbe65440fc6ddc2262b26dd74714f3c370570c486518c8842d6602",
+  "url": "https://github.com/KHeresy/WinYouTubeMusic/releases/download/v0.3.0/WinYouTubeMusic-win-x64.zip",
+  "hash": "2912d103977815e426d76a852f1f507ebe9b0e2d146820b764aaf1fab9948194",
   "shortcuts": [
     [
       "WinYouTubeMusic.exe",
