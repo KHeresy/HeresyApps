@@ -1,0 +1,10 @@
+{
+  "description": "Selectively clean Windows Explorer ShellBag records",
+  "homepage": "https://github.com/KHeresy/ShellBagCleanup",
+  "shortcuts": [
+    [
+      "ShellBagCleanup.exe",
+      "ShellBagCleanup"
+    ]
+  ]
+}
