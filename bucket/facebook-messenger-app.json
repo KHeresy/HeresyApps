@@ -8,7 +8,17 @@
       "Facebook Messenger"
     ]
   ],
-  "version": "1.6.0.20261222",
-  "url": "https://github.com/KHeresy/FacebookMessengerApp/releases/download/v1.6.0%2B20261222/Facebook.Messenger-1.6.0.zip",
-  "hash": "bcc39c23fb7f173fcd832661acdb078a1726e3a1118da1bc504eb0899608089f"
+  "version": "1.7.0.20261227",
+  "url": "https://github.com/KHeresy/FacebookMessengerApp/releases/download/v1.7.0%2B20261227/Facebook.Messenger-1.7.0.zip",
+  "hash": "3089927cfcebd0d4f82ca8f21693d37e7529928884ced7d9bc304afd4fbb4537",
+  "pre_uninstall": [
+    "if ($cmd -eq 'uninstall') {",
+    "    $runKey = 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run'",
+    "    $entryName = 'electron.app.Facebook Messenger'",
+    "    $entry = (Get-ItemProperty -Path $runKey -Name $entryName -ErrorAction SilentlyContinue).$entryName",
+    "    if ($entry -and $entry -like \"*\\apps\\$app\\*\") {",
+    "        Remove-ItemProperty -Path $runKey -Name $entryName -ErrorAction SilentlyContinue",
+    "    }",
+    "}"
+  ]
 }
