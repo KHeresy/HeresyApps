@@ -27,6 +27,7 @@ The Scoop bucket contains:
 - **YouTube Music** — desktop app for Windows ([project](https://github.com/KHeresy/WinYouTubeMusic)). Its manifest is [`bucket/win-youtube-music.json`](bucket/win-youtube-music.json).
 - **Windows Explorer Selector** — a Windows Explorer enhancement tool ([project](https://github.com/KHeresy/WindowsExplorerSelector)). Its manifest is [`bucket/explorer-selector.json`](bucket/explorer-selector.json).
 - **ShellBagCleanup** — selectively cleans Windows Explorer ShellBag records ([project](https://github.com/KHeresy/ShellBagCleanup)). Its manifest is [`bucket/shellbagcleanup.json`](bucket/shellbagcleanup.json); installation becomes available after its first release updates the manifest.
+- **ClipboardAssistant** — Windows clipboard manager with customizable multi-step pipelines and plugins ([project](https://github.com/KHeresy/ClipboardAssistant)). Its manifest is [`bucket/clipboardassistant.json`](bucket/clipboardassistant.json); installation becomes available after its first release updates the manifest.
 
 Add the bucket and install either app:
 
@@ -36,6 +37,7 @@ scoop install heresyapps/facebook-messenger-app
 scoop install heresyapps/win-youtube-music
 scoop install heresyapps/explorer-selector
 scoop install heresyapps/shellbagcleanup
+scoop install heresyapps/clipboardassistant
 ```
 
 The Windows packages use portable ZIPs managed by Scoop; the Facebook Messenger NSIS installer is also available from GitHub Releases. Update Scoop and the apps with `scoop update` followed by `scoop update facebook-messenger-app`, `scoop update win-youtube-music`, or `scoop update explorer-selector`.
@@ -67,6 +69,7 @@ Scoop bucket 提供以下應用程式：
 - **YouTube Music** — Windows 桌面應用程式（[專案連結](https://github.com/KHeresy/WinYouTubeMusic)）。其 manifest 維護於 [`bucket/win-youtube-music.json`](bucket/win-youtube-music.json)。
 - **Windows Explorer Selector** — Windows 檔案總管增強工具（[專案連結](https://github.com/KHeresy/WindowsExplorerSelector)）。其 manifest 維護於 [`bucket/explorer-selector.json`](bucket/explorer-selector.json)。
 - **ShellBagCleanup** — 選擇性清理 Windows 檔案總管的 ShellBag 記錄（[專案連結](https://github.com/KHeresy/ShellBagCleanup)）。其 manifest 維護於 [`bucket/shellbagcleanup.json`](bucket/shellbagcleanup.json)，首次發佈更新 manifest 後即可安裝。
+- **ClipboardAssistant** — 支援多步驟處理流程與外掛擴充的 Windows 剪貼簿管理工具（[專案連結](https://github.com/KHeresy/ClipboardAssistant)）。其 manifest 維護於 [`bucket/clipboardassistant.json`](bucket/clipboardassistant.json)，首次發佈更新 manifest 後即可安裝。
 
 新增 bucket 並安裝任一應用程式：
 
@@ -76,6 +79,7 @@ scoop install heresyapps/facebook-messenger-app
 scoop install heresyapps/win-youtube-music
 scoop install heresyapps/explorer-selector
 scoop install heresyapps/shellbagcleanup
+scoop install heresyapps/clipboardassistant
 ```
 
 Windows 套件使用由 Scoop 管理的免安裝 ZIP；Facebook Messenger 的 NSIS 安裝程式也可從 GitHub Releases 取得。更新 Scoop 後，可使用 `scoop update facebook-messenger-app` 或 `scoop update win-youtube-music` 更新對應應用程式：
@@ -86,4 +90,5 @@ scoop update facebook-messenger-app
 scoop update win-youtube-music
 scoop update explorer-selector
 scoop update shellbagcleanup
+scoop update clipboardassistant
 ```
