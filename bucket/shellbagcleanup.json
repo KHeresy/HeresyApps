@@ -7,11 +7,11 @@
       "ShellBagCleanup"
     ]
   ],
-  "version": "0.1.3",
+  "version": "0.1.4",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/KHeresy/ShellBagCleanup/releases/download/v0.1.3/ShellBagCleanup-v0.1.3-Windows-x64.zip",
-      "hash": "6ad06826a68208e027369d0ed8ead44186d1ab4476c732c5dcf4d190cc7f4301"
+      "url": "https://github.com/KHeresy/ShellBagCleanup/releases/download/v0.1.4/ShellBagCleanup-v0.1.4-Windows-x64.zip",
+      "hash": "f6e3ddcfa3c07a572ed58ae34ca35bb9e2520ac8efc5534e26b4898f3538a059"
     }
   }
 }
