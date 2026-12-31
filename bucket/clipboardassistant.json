@@ -7,11 +7,11 @@
       "Clipboard Assistant"
     ]
   ],
-  "version": "0.3.1",
+  "version": "0.3.2",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/KHeresy/ClipboardAssistant/releases/download/v0.3.1/ClipboardAssistant-v0.3.1-Windows-x64.zip",
-      "hash": "57e8a40c1f16e7779729436f2f79ca129d9280dc03c032b99d7f684aa4ecf6ec"
+      "url": "https://github.com/KHeresy/ClipboardAssistant/releases/download/v0.3.2/ClipboardAssistant-v0.3.2-Windows-x64.zip",
+      "hash": "25b70f4e6b46796749844e8c9d36d45e1a0ad57ef61140a0c6f25eef62779e44"
     }
   }
 }
